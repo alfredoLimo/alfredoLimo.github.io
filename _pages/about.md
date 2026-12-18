@@ -41,6 +41,16 @@ Publications
 }
 </style>
 
+
+<div class="pub">
+  <div class="pub-img"><img src="/images/pubs/soin.png" alt="SOIN"></div>
+  <div class="pub-text">
+    <div class="pub-title"><a href="https://arxiv.org/abs/2609.32717">Agents Recognize Source Inconsistency but Rarely Act on It: Decision-Time Mediation for Grounded Resolution</a></div>
+    <div class="pub-authors"><b>Mohan Li</b>, Chengyu Yu, Martin Gjoreski, Marc Langheinrich</div>
+    <div class="pub-venue">ICLR 2027</div>
+  </div>
+</div>
+
 <div class="pub">
   <div class="pub-img"><img src="/images/pubs/neurips26.png" alt="Alignment-Utility Asymmetry"></div>
   <div class="pub-text">
