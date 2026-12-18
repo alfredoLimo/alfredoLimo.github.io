@@ -11,16 +11,15 @@ redirect_from:
 I'm a fourth-year PhD student at [Università della Svizzera italiana (USI)](https://www.usi.ch/it) in Lugano, Switzerland, in the [People-Centered Computing Lab](https://pc.inf.usi.ch) led by [Professor Marc Langheinrich](https://pc.inf.usi.ch/team/langheinrich) and [Professor Silvia Santini](https://pc.inf.usi.ch/team/santini).
 
 I work on
-**LLM Agent alignment**,
-**Agent Safety**,
-**LLM security/privacy**,
+**LLM alignment**,
+**Agent evaluation**,
+**LLM safety**,
 **Trustworthy ML**,
-**Federated Learning**,
-and **wearables**.
-I also developed a wide range of interests in ubiquitous computing, with a general focus on healthcare.
+and **Federated Learning**.
 Before joining USI, I worked on wearable devices for cardiac care at UC San Diego.
 
-[My CV](https://github.com/user-attachments/files/33328979/MohanLi_resume_2026.pdf)
+[My CV](https://github.com/user-attachments/files/36545832/MohanLi_resume_2027.pdf)
+
 
 Publications
 ======
